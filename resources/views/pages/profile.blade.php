@@ -1,0 +1,12 @@
+@extends('layouts.app')
+
+@section('content')
+    <div class="card shadow mb-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Profil</h6>
+        </div>
+        <div class="card-body">
+            <p>Informasi profil pengguna atau organisasi ditampilkan di sini.</p>
+        </div>
+    </div>
+@endsection

@@ -81,6 +81,43 @@
                 </a>
             </li>
 
+            <!-- Heading: Halaman Publik -->
+            <div class="sidebar-heading">
+                Halaman
+            </div>
+
+            <!-- Nav Items: Public Pages -->
+            <li class="nav-item">
+                <a class="nav-link" href="{{ route('about') }}">
+                    <i class="fas fa-fw fa-info-circle"></i>
+                    <span>About</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ route('news') }}">
+                    <i class="fas fa-fw fa-newspaper"></i>
+                    <span>Berita</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ route('services') }}">
+                    <i class="fas fa-fw fa-concierge-bell"></i>
+                    <span>Layanan</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ route('contact') }}">
+                    <i class="fas fa-fw fa-envelope"></i>
+                    <span>Kontak</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="{{ route('profile') }}">
+                    <i class="fas fa-fw fa-user"></i>
+                    <span>Profil</span>
+                </a>
+            </li>
+
             <!-- Divider -->
             <hr class="sidebar-divider d-none d-md-block">
 
